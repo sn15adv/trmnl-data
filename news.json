@@ -1,16 +1,25 @@
 {
   "articles": [
     {
-      "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says"
+      "title": "Argentina's bid to stop Falklands oil drilling rejected"
+    },
+    {
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school"
     },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
     },
     {
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes"
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets"
     },
     {
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC"
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says"
+    },
+    {
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says"
+    },
+    {
+      "title": "Spanish PM and rivals rally supporters in final pitch for votes"
     },
     {
       "title": "Eight killed in Peruvian military helicopter crash"
@@ -19,16 +28,7 @@
       "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims"
     },
     {
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says"
-    },
-    {
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview"
-    },
-    {
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged"
-    },
-    {
-      "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants"
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC"
     }
   ]
 }

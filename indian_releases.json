@@ -1,26 +1,27 @@
 {
   "hero": {
-    "title": "Aakasamlo Oka Tara",
-    "original_title": "ఆకాశం లో ఒక తార",
-    "language": "Telugu",
-    "rating": 8.0,
-    "release_date": "2026-11-20",
-    "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+    "title": "Yeh Prem Mol Liya",
+    "original_title": "ये प्रेम मोल लिया",
+    "language": "Hindi",
+    "rating": 1.0,
+    "release_date": "2026-11-27",
+    "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to th",
     "genres": [
-      "Drama",
-      "Romance"
+      "Romance",
+      "Family",
+      "Drama"
     ]
   },
   "others": [
     {
-      "title": "Yeh Prem Mol Liya",
+      "title": "Gunmaaster G9",
       "language": "Hindi",
       "release_date": "2026-11-27"
     },
     {
-      "title": "Appa Kutty",
-      "language": "Tamil",
-      "release_date": "2026-11-20"
+      "title": "Prempaatta",
+      "language": "Malayalam",
+      "release_date": "2026-11-27"
     },
     {
       "title": "Delhi 2021",
@@ -28,9 +29,9 @@
       "release_date": "2026-11-25"
     },
     {
-      "title": "Sathyavan Savithiri",
-      "language": "Tamil",
-      "release_date": "2026-11-20"
+      "title": "Hail Mary",
+      "language": "Malayalam",
+      "release_date": "2026-11-26"
     }
   ]
 }

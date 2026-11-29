@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "The Outsiders (Touring)",
-    "date": "2026-11-28",
-    "time": "14:00:00",
-    "venue": "Paramount Theatre",
-    "segment": "Arts & Theatre",
-    "genre": "Theatre",
-    "date_pretty": "Sat Nov 28"
+    "name": "Seahawks Viewing Party ",
+    "date": "2026-11-29",
+    "time": "13:25:00",
+    "venue": "Nate Jackson's Super Funny Comedy C",
+    "segment": "Sports",
+    "genre": "Football",
+    "date_pretty": "Sun Nov 29"
   },
   "others": [
     {
-      "name": "Men's Basketball vs UC Irvine",
-      "date": "2026-11-28",
-      "time": "14:00:00",
-      "venue": "Seattle University Redhawk Center",
+      "name": "The Wizard of Oz - Musical",
+      "date": "2026-11-29",
+      "time": "13:30:00",
+      "venue": "5th Avenue Theatre",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Sun Nov 29"
+    },
+    {
+      "name": "Trans-Siberian Orchestra - The Ghosts Of Christmas",
+      "date": "2026-11-29",
+      "time": "15:00:00",
+      "venue": "Climate Pledge Arena",
+      "segment": "Music",
+      "genre": "Rock",
+      "date_pretty": "Sun Nov 29"
+    },
+    {
+      "name": "Washington Huskies Mens Basketball vs. Norfolk Sta",
+      "date": "2026-11-29",
+      "time": "16:30:00",
+      "venue": "Alaska Airlines Arena at Hec Edmund",
       "segment": "Sports",
       "genre": "Basketball",
-      "date_pretty": "Sat Nov 28"
+      "date_pretty": "Sun Nov 29"
     },
     {
-      "name": "George Balanchine's The Nutcracker",
-      "date": "2026-11-28",
-      "time": "14:00:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
-      "genre": "",
-      "date_pretty": "Sat Nov 28"
-    },
-    {
-      "name": "The Muppet Christmas Carol",
-      "date": "2026-11-28",
-      "time": "15:00:00",
-      "venue": "Admiral Theatre - WA",
-      "segment": "Arts & Theatre",
-      "genre": "Miscellaneous",
-      "date_pretty": "Sat Nov 28"
-    },
-    {
-      "name": "Sounds of the Season",
-      "date": "2026-11-28",
-      "time": "15:00:00",
-      "venue": "Pantages Theater",
-      "segment": "Arts & Theatre",
-      "genre": "Classical",
-      "date_pretty": "Sat Nov 28"
-    },
-    {
-      "name": "Sumo + Sushi - Seattle [Bellevue]",
-      "date": "2026-11-28",
-      "time": "16:30:00",
-      "venue": "Meydenbauer Center",
-      "segment": "Miscellaneous",
-      "genre": "Food & Drink",
-      "date_pretty": "Sat Nov 28"
-    },
-    {
-      "name": "Supreme Showdown 12",
-      "date": "2026-11-28",
+      "name": "Lunar Pilots Album Release",
+      "date": "2026-11-29",
       "time": "17:00:00",
-      "venue": "Tulalip Resort Casino",
-      "segment": "Sports",
-      "genre": "Martial Arts",
-      "date_pretty": "Sat Nov 28"
-    },
-    {
-      "name": "Iris Kymm, MiSSMANAGED, Hot Stepmom, Kissmark",
-      "date": "2026-11-28",
-      "time": "17:30:00",
       "venue": "Chop Suey",
       "segment": "Music",
       "genre": "Alternative",
-      "date_pretty": "Sat Nov 28"
+      "date_pretty": "Sun Nov 29"
+    },
+    {
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-11-29",
+      "time": "17:30:00",
+      "venue": "McCaw Hall",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Sun Nov 29"
+    },
+    {
+      "name": "The Outsiders (Touring)",
+      "date": "2026-11-29",
+      "time": "18:30:00",
+      "venue": "Paramount Theatre",
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "date_pretty": "Sun Nov 29"
+    },
+    {
+      "name": "The Wizard of Oz - Musical",
+      "date": "2026-11-29",
+      "time": "19:00:00",
+      "venue": "5th Avenue Theatre",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Sun Nov 29"
     }
   ]
 }

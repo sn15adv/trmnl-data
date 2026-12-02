@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "Seattle Mariners Ballpark Tour",
-    "date": "2026-11-30",
-    "time": "",
-    "venue": "T-Mobile Park",
-    "segment": "Miscellaneous",
-    "genre": "Undefined",
-    "date_pretty": "Mon Nov 30"
+    "name": "mor ve otesi - Ages 21+",
+    "date": "2026-12-02",
+    "time": "19:00:00",
+    "venue": "Nectar Lounge",
+    "segment": "Undefined",
+    "genre": "",
+    "date_pretty": "Wed Dec 2"
   },
   "others": [
     {
-      "name": "Seattle Kraken vs. Dallas Stars",
-      "date": "2026-12-01",
-      "time": "18:40:00",
-      "venue": "Climate Pledge Arena",
+      "name": "Everett Silvertips vs. Spokane Chiefs",
+      "date": "2026-12-02",
+      "time": "19:05:00",
+      "venue": "Angel Of The Winds Arena",
       "segment": "Sports",
       "genre": "Hockey",
-      "date_pretty": "Tue Dec 1"
+      "date_pretty": "Wed Dec 2"
     },
     {
-      "name": "Men's Basketball vs Norfolk State",
-      "date": "2026-12-01",
-      "time": "19:00:00",
-      "venue": "Seattle University Redhawk Center",
-      "segment": "Sports",
-      "genre": "Basketball",
-      "date_pretty": "Tue Dec 1"
-    },
-    {
-      "name": "Tuesdays With Kev- Down By Law (free movie night)",
-      "date": "2026-12-01",
-      "time": "19:00:00",
-      "venue": "Clock-Out Lounge",
+      "name": "The Wizard of Oz - Musical",
+      "date": "2026-12-02",
+      "time": "19:30:00",
+      "venue": "5th Avenue Theatre",
       "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Tue Dec 1"
+      "date_pretty": "Wed Dec 2"
     },
     {
-      "name": "Tight Five Tuesdays Open Mic!",
-      "date": "2026-12-01",
-      "time": "19:00:00",
-      "venue": "Nate Jackson's Super Funny Comedy C",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Tue Dec 1"
+      "name": "Insomnium & Amorphis",
+      "date": "2026-12-02",
+      "time": "19:30:00",
+      "venue": "The Showbox",
+      "segment": "Music",
+      "genre": "Rock",
+      "date_pretty": "Wed Dec 2"
     },
     {
       "name": "The Outsiders (Touring)",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "time": "19:30:00",
       "venue": "Paramount Theatre",
       "segment": "Arts & Theatre",
       "genre": "Theatre",
-      "date_pretty": "Tue Dec 1"
+      "date_pretty": "Wed Dec 2"
     },
     {
-      "name": "The Rewatchables LIVE!",
-      "date": "2026-12-01",
-      "time": "19:30:00",
-      "venue": "Moore Theatre",
-      "segment": "Miscellaneous",
-      "genre": "Community/Civic",
-      "date_pretty": "Tue Dec 1"
-    },
-    {
-      "name": "Yung Gravy",
-      "date": "2026-12-01",
+      "name": "Little Venom, Tripe, Understater",
+      "date": "2026-12-02",
       "time": "20:00:00",
-      "venue": "Showbox SODO",
+      "venue": "Chop Suey",
       "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Tue Dec 1"
+      "genre": "Alternative",
+      "date_pretty": "Wed Dec 2"
+    },
+    {
+      "name": "Buck Meek, Kisser",
+      "date": "2026-12-02",
+      "time": "20:00:00",
+      "venue": "The Crocodile",
+      "segment": "Music",
+      "genre": "Folk",
+      "date_pretty": "Wed Dec 2"
+    },
+    {
+      "name": "A John Waters Christmas",
+      "date": "2026-12-02",
+      "time": "20:00:00",
+      "venue": "Neptune Theatre",
+      "segment": "Arts & Theatre",
+      "genre": "Comedy",
+      "date_pretty": "Wed Dec 2"
     }
   ]
 }

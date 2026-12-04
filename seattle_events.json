@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "feeble little horse",
-    "date": "2026-12-03",
-    "time": "19:00:00",
-    "venue": "Neumos",
-    "segment": "Music",
-    "genre": "Alternative",
-    "date_pretty": "Thu Dec 3"
+    "name": "The Magical Music of Harry Potter - Premium Experi",
+    "date": "2026-12-04",
+    "time": "16:30:00",
+    "venue": "Rialto Theater",
+    "segment": "Miscellaneous",
+    "genre": "Undefined",
+    "date_pretty": "Fri Dec 4"
   },
   "others": [
     {
-      "name": "Seattle Kraken vs. Dallas Stars",
-      "date": "2026-12-03",
-      "time": "19:00:00",
-      "venue": "Climate Pledge Arena",
-      "segment": "Sports",
-      "genre": "Hockey",
-      "date_pretty": "Thu Dec 3"
+      "name": "The Magical Music of Harry Potter In Concert",
+      "date": "2026-12-04",
+      "time": "16:30:00",
+      "venue": "Rialto Theater",
+      "segment": "Music",
+      "genre": "Classical",
+      "date_pretty": "Fri Dec 4"
     },
     {
-      "name": "Drop The Star - Ages 21+",
-      "date": "2026-12-03",
+      "name": "Tape B",
+      "date": "2026-12-04",
       "time": "19:00:00",
-      "venue": "Nectar Lounge",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Thu Dec 3"
+      "venue": "WAMU Theater",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "date_pretty": "Fri Dec 4"
+    },
+    {
+      "name": "WAMU Theater Amplified: Tape B (Not an Event Ticke",
+      "date": "2026-12-04",
+      "time": "19:00:00",
+      "venue": "WAMU Theater",
+      "segment": "Miscellaneous",
+      "genre": "Undefined",
+      "date_pretty": "Fri Dec 4"
+    },
+    {
+      "name": "Bill Bellamy",
+      "date": "2026-12-04",
+      "time": "19:00:00",
+      "venue": "Nate Jackson's Super Funny Comedy C",
+      "segment": "Arts & Theatre",
+      "genre": "Comedy",
+      "date_pretty": "Fri Dec 4"
+    },
+    {
+      "name": "Seattle Thunderbirds vs. Kelowna Rockets",
+      "date": "2026-12-04",
+      "time": "19:05:00",
+      "venue": "accesso ShoWare Center",
+      "segment": "Sports",
+      "genre": "Miscellaneous",
+      "date_pretty": "Fri Dec 4"
     },
     {
       "name": "The Wizard of Oz - Musical",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "time": "19:30:00",
       "venue": "5th Avenue Theatre",
       "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Thu Dec 3"
+      "date_pretty": "Fri Dec 4"
     },
     {
-      "name": "The Outsiders (Touring)",
-      "date": "2026-12-03",
+      "name": "The Fab Four: Tribute to the Beatles' A Hard Day's",
+      "date": "2026-12-04",
       "time": "19:30:00",
-      "venue": "Paramount Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Theatre",
-      "date_pretty": "Thu Dec 3"
-    },
-    {
-      "name": "100.7 Hometown Holiday w/ Gavin Adcock",
-      "date": "2026-12-03",
-      "time": "19:30:00",
-      "venue": "accesso ShoWare Center",
+      "venue": "Moore Theatre",
       "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Thu Dec 3"
-    },
-    {
-      "name": "Kamasi Washington - The Yule Benefit Tour 2026 - a",
-      "date": "2026-12-03",
-      "time": "20:00:00",
-      "venue": "The Showbox",
-      "segment": "Music",
-      "genre": "Blues",
-      "date_pretty": "Thu Dec 3"
-    },
-    {
-      "name": "Pronoia Program Benefit Show",
-      "date": "2026-12-03",
-      "time": "20:00:00",
-      "venue": "Chop Suey",
-      "segment": "Miscellaneous",
-      "genre": "",
-      "date_pretty": "Thu Dec 3"
+      "genre": "Undefined",
+      "date_pretty": "Fri Dec 4"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "hero": {
-    "title": "Yeh Prem Mol Liya",
-    "original_title": "ये प्रेम मोल लिया",
+    "title": "Maatrubhumi:  May War Rest in Peace",
+    "original_title": "मातृभूमि",
     "language": "Hindi",
-    "rating": 6.2,
-    "release_date": "2026-11-27",
-    "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to th",
+    "rating": 0.0,
+    "release_date": "2026-12-04",
+    "overview": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on 15 June 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese",
     "genres": [
-      "Romance",
-      "Family",
-      "Drama"
+      "Action",
+      "Drama",
+      "History"
     ]
   },
   "others": [
@@ -19,19 +19,19 @@
       "release_date": "2026-12-24"
     },
     {
-      "title": "Gunmaaster G9",
-      "language": "Hindi",
-      "release_date": "2026-11-27"
-    },
-    {
-      "title": "Maatrubhumi:  May War Rest in ",
+      "title": "Eetha",
       "language": "Hindi",
       "release_date": "2026-12-04"
     },
     {
-      "title": "Prempaatta",
-      "language": "Malayalam",
-      "release_date": "2026-11-27"
+      "title": "Train",
+      "language": "Tamil",
+      "release_date": "2026-12-04"
+    },
+    {
+      "title": "Vrushakarma",
+      "language": "Telugu",
+      "release_date": "2026-12-03"
     }
   ]
 }

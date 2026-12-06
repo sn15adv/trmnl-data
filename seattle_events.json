@@ -1,76 +1,76 @@
 {
   "hero": {
     "name": "The Wizard of Oz - Musical",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "time": "13:30:00",
     "venue": "5th Avenue Theatre",
     "segment": "Undefined",
     "genre": "",
-    "date_pretty": "Sat Dec 5"
+    "date_pretty": "Sun Dec 6"
   },
   "others": [
     {
-      "name": "The Outsiders (Touring)",
-      "date": "2026-12-05",
-      "time": "14:00:00",
-      "venue": "Paramount Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Theatre",
-      "date_pretty": "Sat Dec 5"
-    },
-    {
-      "name": "George Balanchine's The Nutcracker",
-      "date": "2026-12-05",
-      "time": "14:00:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
-      "genre": "",
-      "date_pretty": "Sat Dec 5"
-    },
-    {
       "name": "Dina Martina",
-      "date": "2026-12-05",
-      "time": "15:00:00",
+      "date": "2026-12-06",
+      "time": "14:00:00",
       "venue": "Union Arts Center",
       "segment": "Arts & Theatre",
       "genre": "Miscellaneous",
-      "date_pretty": "Sat Dec 5"
+      "date_pretty": "Sun Dec 6"
     },
     {
-      "name": "Washington Huskies Womens Basketball vs. USC Troja",
-      "date": "2026-12-05",
-      "time": "",
-      "venue": "Alaska Airlines Arena at Hec Edmund",
+      "name": "Holiday Pops with Megan Hilty",
+      "date": "2026-12-06",
+      "time": "14:00:00",
+      "venue": "Taper Auditorium",
+      "segment": "Arts & Theatre",
+      "genre": "Miscellaneous",
+      "date_pretty": "Sun Dec 6"
+    },
+    {
+      "name": "Symphony Tacoma: Holiday Favorites ",
+      "date": "2026-12-06",
+      "time": "14:30:00",
+      "venue": "Pantages Theater",
+      "segment": "Arts & Theatre",
+      "genre": "Classical",
+      "date_pretty": "Sun Dec 6"
+    },
+    {
+      "name": "Seattle Thunderbirds vs. Victoria Royals",
+      "date": "2026-12-06",
+      "time": "16:05:00",
+      "venue": "accesso ShoWare Center",
       "segment": "Sports",
-      "genre": "Basketball",
-      "date_pretty": "Sat Dec 5"
+      "genre": "Miscellaneous",
+      "date_pretty": "Sun Dec 6"
+    },
+    {
+      "name": "Everett Silvertips vs. Tri-City Americans",
+      "date": "2026-12-06",
+      "time": "16:05:00",
+      "venue": "Angel Of The Winds Arena",
+      "segment": "Sports",
+      "genre": "Hockey",
+      "date_pretty": "Sun Dec 6"
     },
     {
       "name": "The Music of Lord of the Rings - Premium Experienc",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "time": "16:30:00",
       "venue": "Rialto Theater",
       "segment": "Miscellaneous",
       "genre": "Undefined",
-      "date_pretty": "Sat Dec 5"
+      "date_pretty": "Sun Dec 6"
     },
     {
       "name": "The Music of The Lord of The Rings, The Hobbit & T",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "time": "16:30:00",
       "venue": "Rialto Theater",
       "segment": "Music",
       "genre": "Classical",
-      "date_pretty": "Sat Dec 5"
-    },
-    {
-      "name": "Grapevine Groove - Ages 21+",
-      "date": "2026-12-05",
-      "time": "17:00:00",
-      "venue": "Nectar Lounge",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Sat Dec 5"
+      "date_pretty": "Sun Dec 6"
     }
   ]
 }

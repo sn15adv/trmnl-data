@@ -1,22 +1,22 @@
 {
   "hero": {
-    "title": "Maatrubhumi:  May War Rest in Peace",
-    "original_title": "मातृभूमि",
-    "language": "Hindi",
-    "rating": 0.0,
-    "release_date": "2026-12-04",
-    "overview": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on 15 June 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese",
+    "title": "Vrushakarma",
+    "original_title": "వృషకర్మ",
+    "language": "Telugu",
+    "rating": 6.3,
+    "release_date": "2026-12-03",
+    "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied ",
     "genres": [
-      "Action",
-      "Drama",
-      "History"
+      "Mystery",
+      "Thriller",
+      "Adventure"
     ]
   },
   "others": [
     {
-      "title": "King",
+      "title": "Maatrubhumi:  May War Rest in ",
       "language": "Hindi",
-      "release_date": "2026-12-24"
+      "release_date": "2026-12-04"
     },
     {
       "title": "Eetha",
@@ -24,14 +24,14 @@
       "release_date": "2026-12-04"
     },
     {
+      "title": "King",
+      "language": "Hindi",
+      "release_date": "2026-12-24"
+    },
+    {
       "title": "Train",
       "language": "Tamil",
       "release_date": "2026-12-04"
-    },
-    {
-      "title": "Vrushakarma",
-      "language": "Telugu",
-      "release_date": "2026-12-03"
     }
   ]
 }

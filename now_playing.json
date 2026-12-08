@@ -1,10 +1,10 @@
 {
   "hero": {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "rating": 7.6,
-    "runtime": "2h 39m",
-    "release_date": "2026-11-20",
-    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quel",
+    "title": "Spider-Man: Brand New Day",
+    "rating": 8.4,
+    "runtime": "2h 25m",
+    "release_date": "2026-07-31",
+    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to ",
     "genres": [
       "Science Fiction",
       "Action",
@@ -13,8 +13,8 @@
   },
   "others": [
     {
-      "title": "Spider-Man: Brand New Day",
-      "rating": 8.4
+      "title": "The Hunger Games: Sunrise on the Re",
+      "rating": 7.6
     },
     {
       "title": "Scene",
@@ -22,11 +22,11 @@
     },
     {
       "title": "The Gallerist",
-      "rating": 6.4
+      "rating": 6.2
     },
     {
-      "title": "Hexed",
-      "rating": 6.5
+      "title": "Dune: Part Two",
+      "rating": 8.1
     }
   ]
 }

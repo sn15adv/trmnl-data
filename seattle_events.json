@@ -1,75 +1,75 @@
 {
   "hero": {
-    "name": "VIP M&G ADD-ON",
-    "date": "2026-12-07",
-    "time": "19:30:00",
-    "venue": "Moore Theatre",
+    "name": "Raised By TV Events Presents: all ages Avengers fi",
+    "date": "2026-12-08",
+    "time": "18:30:00",
+    "venue": "Clock-Out Lounge",
     "segment": "Miscellaneous",
-    "genre": "Undefined",
-    "date_pretty": "Mon Dec 7"
+    "genre": "",
+    "date_pretty": "Tue Dec 8"
   },
   "others": [
     {
-      "name": "A Drag Queen Christmas",
-      "date": "2026-12-07",
-      "time": "19:30:00",
-      "venue": "Moore Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Performance Art",
-      "date_pretty": "Mon Dec 7"
-    },
-    {
-      "name": "Oliver Hazard",
-      "date": "2026-12-07",
-      "time": "19:30:00",
-      "venue": "The Fremont Abbey",
+      "name": "Ripe (21 and Over)",
+      "date": "2026-12-08",
+      "time": "19:00:00",
+      "venue": "Neumos",
       "segment": "Music",
-      "genre": "Country",
-      "date_pretty": "Mon Dec 7"
+      "genre": "Other",
+      "date_pretty": "Tue Dec 8"
     },
     {
-      "name": "Anna Eisch, Persephone Darke, Fish Teeth",
-      "date": "2026-12-07",
-      "time": "20:00:00",
-      "venue": "Chop Suey",
+      "name": "Olivia Rodrigo: The Unraveled Tour",
+      "date": "2026-12-08",
+      "time": "19:00:00",
+      "venue": "Climate Pledge Arena",
       "segment": "Music",
-      "genre": "Alternative",
-      "date_pretty": "Mon Dec 7"
+      "genre": "Pop",
+      "date_pretty": "Tue Dec 8"
     },
     {
-      "name": "Strawberry Guy",
-      "date": "2026-12-07",
+      "name": "Washington Huskies Mens Basketball vs. Southern Ut",
+      "date": "2026-12-08",
+      "time": "19:00:00",
+      "venue": "Alaska Airlines Arena at Hec Edmund",
+      "segment": "Sports",
+      "genre": "Basketball",
+      "date_pretty": "Tue Dec 8"
+    },
+    {
+      "name": "Tight Five Tuesdays Open Mic!",
+      "date": "2026-12-08",
+      "time": "19:00:00",
+      "venue": "Nate Jackson's Super Funny Comedy C",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Tue Dec 8"
+    },
+    {
+      "name": "Suicide Silence w/ Emmure",
+      "date": "2026-12-08",
+      "time": "19:30:00",
+      "venue": "Showbox SODO",
+      "segment": "Music",
+      "genre": "Other",
+      "date_pretty": "Tue Dec 8"
+    },
+    {
+      "name": "UNKLE / UNKLE SOUNDS North America Tour 2026",
+      "date": "2026-12-08",
       "time": "20:00:00",
       "venue": "Neptune Theatre",
       "segment": "Music",
-      "genre": "Pop",
-      "date_pretty": "Mon Dec 7"
+      "genre": "Dance/Electronic",
+      "date_pretty": "Tue Dec 8"
     },
     {
-      "name": "Jessica Lea Mayfield w/ Horsepower",
-      "date": "2026-12-07",
+      "name": "The Bobby Lees w/ Forty Feet Tall",
+      "date": "2026-12-08",
       "time": "20:00:00",
       "venue": "Tractor",
       "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Mon Dec 7"
-    },
-    {
-      "name": "Seattle Mariners Ballpark Tour",
-      "date": "2026-12-07",
-      "time": "",
-      "venue": "T-Mobile Park",
-      "segment": "Miscellaneous",
-      "genre": "Undefined",
-      "date_pretty": "Mon Dec 7"
-    },
-    {
-      "name": "Raised By TV Events Presents: all ages Avengers fi",
-      "date": "2026-12-08",
-      "time": "18:30:00",
-      "venue": "Clock-Out Lounge",
-      "segment": "Miscellaneous",
-      "genre": "",
+      "genre": "Rock",
       "date_pretty": "Tue Dec 8"
     }
   ]

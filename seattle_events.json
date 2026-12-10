@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "Raised By TV Events Presents: all ages Avengers fi",
-    "date": "2026-12-08",
-    "time": "18:30:00",
+    "name": "Closed",
+    "date": "2026-12-09",
+    "time": "18:00:00",
     "venue": "Clock-Out Lounge",
     "segment": "Miscellaneous",
     "genre": "",
-    "date_pretty": "Tue Dec 8"
+    "date_pretty": "Wed Dec 9"
   },
   "others": [
     {
-      "name": "Ripe (21 and Over)",
-      "date": "2026-12-08",
-      "time": "19:00:00",
-      "venue": "Neumos",
-      "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Tue Dec 8"
-    },
-    {
-      "name": "Olivia Rodrigo: The Unraveled Tour",
-      "date": "2026-12-08",
-      "time": "19:00:00",
+      "name": "Seattle Kraken vs. Washington Capitals",
+      "date": "2026-12-10",
+      "time": "18:30:00",
       "venue": "Climate Pledge Arena",
-      "segment": "Music",
-      "genre": "Pop",
-      "date_pretty": "Tue Dec 8"
+      "segment": "Sports",
+      "genre": "Hockey",
+      "date_pretty": "Thu Dec 10"
     },
     {
-      "name": "Washington Huskies Mens Basketball vs. Southern Ut",
-      "date": "2026-12-08",
+      "name": "Christmas with CeCe Winans featuring Angie Winans ",
+      "date": "2026-12-10",
+      "time": "19:00:00",
+      "venue": "WAMU Theater",
+      "segment": "Music",
+      "genre": "Religious",
+      "date_pretty": "Thu Dec 10"
+    },
+    {
+      "name": "Christmas with CeCe Winans | Official Ticket + Hot",
+      "date": "2026-12-10",
+      "time": "19:00:00",
+      "venue": "WAMU Theater",
+      "segment": "Music",
+      "genre": "Religious",
+      "date_pretty": "Thu Dec 10"
+    },
+    {
+      "name": "WAMU Theater Amplified Access: CeCe Winans (Not an",
+      "date": "2026-12-10",
+      "time": "19:00:00",
+      "venue": "WAMU Theater",
+      "segment": "Miscellaneous",
+      "genre": "Undefined",
+      "date_pretty": "Thu Dec 10"
+    },
+    {
+      "name": "Washington Huskies Womens Basketball vs. Southern ",
+      "date": "2026-12-10",
       "time": "19:00:00",
       "venue": "Alaska Airlines Arena at Hec Edmund",
       "segment": "Sports",
       "genre": "Basketball",
-      "date_pretty": "Tue Dec 8"
+      "date_pretty": "Thu Dec 10"
     },
     {
-      "name": "Tight Five Tuesdays Open Mic!",
-      "date": "2026-12-08",
+      "name": "Tacoma City Theaters: Movie Series - The Santa Cla",
+      "date": "2026-12-10",
+      "time": "19:00:00",
+      "venue": "Theatre On the Square",
+      "segment": "Film",
+      "genre": "Miscellaneous",
+      "date_pretty": "Thu Dec 10"
+    },
+    {
+      "name": "Slink Johnson",
+      "date": "2026-12-10",
       "time": "19:00:00",
       "venue": "Nate Jackson's Super Funny Comedy C",
       "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Tue Dec 8"
-    },
-    {
-      "name": "Suicide Silence w/ Emmure",
-      "date": "2026-12-08",
-      "time": "19:30:00",
-      "venue": "Showbox SODO",
-      "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Tue Dec 8"
-    },
-    {
-      "name": "UNKLE / UNKLE SOUNDS North America Tour 2026",
-      "date": "2026-12-08",
-      "time": "20:00:00",
-      "venue": "Neptune Theatre",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "date_pretty": "Tue Dec 8"
-    },
-    {
-      "name": "The Bobby Lees w/ Forty Feet Tall",
-      "date": "2026-12-08",
-      "time": "20:00:00",
-      "venue": "Tractor",
-      "segment": "Music",
-      "genre": "Rock",
-      "date_pretty": "Tue Dec 8"
+      "date_pretty": "Thu Dec 10"
     }
   ]
 }

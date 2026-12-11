@@ -1,25 +1,18 @@
 {
   "hero": {
-    "title": "Vrushakarma",
-    "original_title": "వృషకర్మ",
-    "language": "Telugu",
-    "rating": 6.5,
-    "release_date": "2026-12-03",
-    "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied ",
+    "title": "Eetha",
+    "original_title": "ईथा",
+    "language": "Hindi",
+    "rating": 6.0,
+    "release_date": "2026-12-04",
+    "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
     "genres": [
-      "Mystery",
-      "Thriller",
-      "Adventure"
+      "Drama"
     ]
   },
   "others": [
     {
       "title": "Maatrubhumi:  May War Rest in ",
-      "language": "Hindi",
-      "release_date": "2026-12-04"
-    },
-    {
-      "title": "Eetha",
       "language": "Hindi",
       "release_date": "2026-12-04"
     },
@@ -30,6 +23,11 @@
     },
     {
       "title": "Makkal Kaavalan",
+      "language": "Tamil",
+      "release_date": "2026-12-04"
+    },
+    {
+      "title": "Train",
       "language": "Tamil",
       "release_date": "2026-12-04"
     }

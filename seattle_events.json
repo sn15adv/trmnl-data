@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "Closed",
-    "date": "2026-12-09",
-    "time": "18:00:00",
-    "venue": "Clock-Out Lounge",
+    "name": "Pre-Game Tours - Climate Pledge Arena Tours",
+    "date": "2026-12-10",
+    "time": "",
+    "venue": "Climate Pledge Arena",
     "segment": "Miscellaneous",
-    "genre": "",
-    "date_pretty": "Wed Dec 9"
+    "genre": "Undefined",
+    "date_pretty": "Thu Dec 10"
   },
   "others": [
     {
-      "name": "Seattle Kraken vs. Washington Capitals",
-      "date": "2026-12-10",
-      "time": "18:30:00",
-      "venue": "Climate Pledge Arena",
-      "segment": "Sports",
-      "genre": "Hockey",
-      "date_pretty": "Thu Dec 10"
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-12-11",
+      "time": "14:00:00",
+      "venue": "McCaw Hall",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Fri Dec 11"
     },
     {
-      "name": "Christmas with CeCe Winans featuring Angie Winans ",
-      "date": "2026-12-10",
-      "time": "19:00:00",
-      "venue": "WAMU Theater",
+      "name": "That 1 Guy",
+      "date": "2026-12-11",
+      "time": "17:30:00",
+      "venue": "Nectar Lounge",
       "segment": "Music",
-      "genre": "Religious",
-      "date_pretty": "Thu Dec 10"
+      "genre": "Other",
+      "date_pretty": "Fri Dec 11"
     },
     {
-      "name": "Christmas with CeCe Winans | Official Ticket + Hot",
-      "date": "2026-12-10",
-      "time": "19:00:00",
-      "venue": "WAMU Theater",
+      "name": "Earlybirds Club (21 and Over)",
+      "date": "2026-12-11",
+      "time": "18:00:00",
+      "venue": "The Showbox",
       "segment": "Music",
-      "genre": "Religious",
-      "date_pretty": "Thu Dec 10"
+      "genre": "Dance/Electronic",
+      "date_pretty": "Fri Dec 11"
     },
     {
-      "name": "WAMU Theater Amplified Access: CeCe Winans (Not an",
-      "date": "2026-12-10",
+      "name": "Eyes Set To Kill",
+      "date": "2026-12-11",
       "time": "19:00:00",
-      "venue": "WAMU Theater",
+      "venue": "El Corazon",
+      "segment": "Music",
+      "genre": "Other",
+      "date_pretty": "Fri Dec 11"
+    },
+    {
+      "name": "Tacoma City Ballet: Nutcracker",
+      "date": "2026-12-11",
+      "time": "19:00:00",
+      "venue": "Pantages Theater",
+      "segment": "Arts & Theatre",
+      "genre": "Dance",
+      "date_pretty": "Fri Dec 11"
+    },
+    {
+      "name": "Tacoma City Ballet: Nutcracker - Tacoma Premium Ex",
+      "date": "2026-12-11",
+      "time": "19:00:00",
+      "venue": "Pantages Theater",
       "segment": "Miscellaneous",
       "genre": "Undefined",
-      "date_pretty": "Thu Dec 10"
+      "date_pretty": "Fri Dec 11"
     },
     {
-      "name": "Washington Huskies Womens Basketball vs. Southern ",
-      "date": "2026-12-10",
-      "time": "19:00:00",
-      "venue": "Alaska Airlines Arena at Hec Edmund",
-      "segment": "Sports",
-      "genre": "Basketball",
-      "date_pretty": "Thu Dec 10"
-    },
-    {
-      "name": "Tacoma City Theaters: Movie Series - The Santa Cla",
-      "date": "2026-12-10",
-      "time": "19:00:00",
-      "venue": "Theatre On the Square",
-      "segment": "Film",
-      "genre": "Miscellaneous",
-      "date_pretty": "Thu Dec 10"
-    },
-    {
-      "name": "Slink Johnson",
-      "date": "2026-12-10",
+      "name": "Cedric the Entertainer",
+      "date": "2026-12-11",
       "time": "19:00:00",
       "venue": "Nate Jackson's Super Funny Comedy C",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Thu Dec 10"
+      "segment": "Arts & Theatre",
+      "genre": "Comedy",
+      "date_pretty": "Fri Dec 11"
     }
   ]
 }

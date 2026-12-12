@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "Pre-Game Tours - Climate Pledge Arena Tours",
-    "date": "2026-12-10",
-    "time": "",
-    "venue": "Climate Pledge Arena",
-    "segment": "Miscellaneous",
-    "genre": "Undefined",
-    "date_pretty": "Thu Dec 10"
+    "name": "Jason Ross",
+    "date": "2026-12-11",
+    "time": "23:00:00",
+    "venue": "The Showbox",
+    "segment": "Music",
+    "genre": "Other",
+    "date_pretty": "Fri Dec 11"
   },
   "others": [
     {
-      "name": "George Balanchine's The Nutcracker",
+      "name": "Lumen Field Stadium Tours",
       "date": "2026-12-11",
-      "time": "14:00:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
-      "genre": "",
-      "date_pretty": "Fri Dec 11"
-    },
-    {
-      "name": "That 1 Guy",
-      "date": "2026-12-11",
-      "time": "17:30:00",
-      "venue": "Nectar Lounge",
-      "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Fri Dec 11"
-    },
-    {
-      "name": "Earlybirds Club (21 and Over)",
-      "date": "2026-12-11",
-      "time": "18:00:00",
-      "venue": "The Showbox",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "date_pretty": "Fri Dec 11"
-    },
-    {
-      "name": "Eyes Set To Kill",
-      "date": "2026-12-11",
-      "time": "19:00:00",
-      "venue": "El Corazon",
-      "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Fri Dec 11"
-    },
-    {
-      "name": "Tacoma City Ballet: Nutcracker",
-      "date": "2026-12-11",
-      "time": "19:00:00",
-      "venue": "Pantages Theater",
-      "segment": "Arts & Theatre",
-      "genre": "Dance",
-      "date_pretty": "Fri Dec 11"
-    },
-    {
-      "name": "Tacoma City Ballet: Nutcracker - Tacoma Premium Ex",
-      "date": "2026-12-11",
-      "time": "19:00:00",
-      "venue": "Pantages Theater",
+      "time": "",
+      "venue": "Lumen Field Stadium Tours",
       "segment": "Miscellaneous",
       "genre": "Undefined",
       "date_pretty": "Fri Dec 11"
     },
     {
-      "name": "Cedric the Entertainer",
+      "name": "Seattle Mariners Ballpark Tour",
       "date": "2026-12-11",
-      "time": "19:00:00",
-      "venue": "Nate Jackson's Super Funny Comedy C",
-      "segment": "Arts & Theatre",
-      "genre": "Comedy",
+      "time": "",
+      "venue": "T-Mobile Park",
+      "segment": "Miscellaneous",
+      "genre": "Undefined",
       "date_pretty": "Fri Dec 11"
+    },
+    {
+      "name": "Women's Basketball vs Lewis & Clark",
+      "date": "2026-12-12",
+      "time": "13:00:00",
+      "venue": "Seattle University Redhawk Center",
+      "segment": "Sports",
+      "genre": "Basketball",
+      "date_pretty": "Sat Dec 12"
+    },
+    {
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-12-12",
+      "time": "14:00:00",
+      "venue": "McCaw Hall",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Sat Dec 12"
+    },
+    {
+      "name": "Enigma ASD presents: Enigma Band Concert",
+      "date": "2026-12-12",
+      "time": "14:00:00",
+      "venue": "Clock-Out Lounge",
+      "segment": "Music",
+      "genre": "Other",
+      "date_pretty": "Sat Dec 12"
+    },
+    {
+      "name": "Washington Huskies Womens Basketball vs. Northern ",
+      "date": "2026-12-12",
+      "time": "14:00:00",
+      "venue": "Alaska Airlines Arena at Hec Edmund",
+      "segment": "Sports",
+      "genre": "Basketball",
+      "date_pretty": "Sat Dec 12"
+    },
+    {
+      "name": "The Nutcracker",
+      "date": "2026-12-12",
+      "time": "14:00:00",
+      "venue": "Admiral Theatre - WA",
+      "segment": "Miscellaneous",
+      "genre": "Holiday",
+      "date_pretty": "Sat Dec 12"
     }
   ]
 }

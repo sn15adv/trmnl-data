@@ -1,35 +1,36 @@
 {
   "hero": {
-    "title": "Eetha",
-    "original_title": "ईथा",
+    "title": "King",
+    "original_title": "किंग",
     "language": "Hindi",
-    "rating": 6.0,
-    "release_date": "2026-12-04",
-    "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
+    "rating": 0.0,
+    "release_date": "2026-12-24",
+    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "genres": [
-      "Drama"
+      "Action",
+      "Thriller"
     ]
   },
   "others": [
     {
-      "title": "Maatrubhumi:  May War Rest in ",
-      "language": "Hindi",
-      "release_date": "2026-12-04"
-    },
-    {
-      "title": "King",
-      "language": "Hindi",
+      "title": "Athimanoharam",
+      "language": "Malayalam",
       "release_date": "2026-12-24"
     },
     {
-      "title": "Makkal Kaavalan",
-      "language": "Tamil",
-      "release_date": "2026-12-04"
+      "title": "Paathira Kurukkan",
+      "language": "Malayalam",
+      "release_date": "2026-12-11"
     },
     {
-      "title": "Train",
+      "title": "Thagappan",
       "language": "Tamil",
-      "release_date": "2026-12-04"
+      "release_date": "2026-12-24"
+    },
+    {
+      "title": "Dada",
+      "language": "Telugu",
+      "release_date": "2026-12-24"
     }
   ]
 }

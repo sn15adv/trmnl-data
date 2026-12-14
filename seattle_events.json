@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "Cedric the Entertainer",
-    "date": "2026-12-12",
-    "time": "21:30:00",
-    "venue": "Nate Jackson's Super Funny Comedy C",
-    "segment": "Arts & Theatre",
-    "genre": "Comedy",
-    "date_pretty": "Sat Dec 12"
+    "name": "Flammable",
+    "date": "2026-12-13",
+    "time": "22:00:00",
+    "venue": "Chop Suey",
+    "segment": "Music",
+    "genre": "Dance/Electronic",
+    "date_pretty": "Sun Dec 13"
   },
   "others": [
     {
-      "name": "Cedric the Entertainer",
-      "date": "2026-12-12",
-      "time": "21:30:00",
-      "venue": "Nate Jacksons Super Funny Comedy Cl",
+      "name": "WAMU Theater Amplified: Victoria Monet (Not an Eve",
+      "date": "2026-12-14",
+      "time": "20:00:00",
+      "venue": "WAMU Theater",
+      "segment": "Miscellaneous",
+      "genre": "Undefined",
+      "date_pretty": "Mon Dec 14"
+    },
+    {
+      "name": "Clock-Out Lounge Presents: Collide-O-Scope Xmess 2",
+      "date": "2026-12-14",
+      "time": "20:00:00",
+      "venue": "Clock-Out Lounge",
       "segment": "Arts & Theatre",
+      "genre": "Classical",
+      "date_pretty": "Mon Dec 14"
+    },
+    {
+      "name": "Collide-O-Scope",
+      "date": "2026-12-14",
+      "time": "20:00:00",
+      "venue": "Clock-Out Lounge",
+      "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Sat Dec 12"
+      "date_pretty": "Mon Dec 14"
+    },
+    {
+      "name": "Victoria Monét: Frequency Of Love Tour",
+      "date": "2026-12-14",
+      "time": "21:00:00",
+      "venue": "Paramount Theatre",
+      "segment": "Music",
+      "genre": "Pop",
+      "date_pretty": "Mon Dec 14"
     },
     {
       "name": "Lumen Field Stadium Tours",
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "time": "",
       "venue": "Lumen Field Stadium Tours",
       "segment": "Miscellaneous",
       "genre": "Undefined",
-      "date_pretty": "Sat Dec 12"
+      "date_pretty": "Mon Dec 14"
     },
     {
-      "name": "Pre-Game Tours - Climate Pledge Arena Tours",
-      "date": "2026-12-12",
+      "name": "Seattle Mariners Ballpark Tour",
+      "date": "2026-12-14",
       "time": "",
-      "venue": "Climate Pledge Arena",
+      "venue": "T-Mobile Park",
       "segment": "Miscellaneous",
       "genre": "Undefined",
-      "date_pretty": "Sat Dec 12"
+      "date_pretty": "Mon Dec 14"
     },
     {
-      "name": "Holiday Brunch with Santa",
-      "date": "2026-12-13",
-      "time": "11:00:00",
-      "venue": "Kiana Lodge",
-      "segment": "Miscellaneous",
-      "genre": "Holiday",
-      "date_pretty": "Sun Dec 13"
-    },
-    {
-      "name": "George Balanchine's The Nutcracker",
-      "date": "2026-12-13",
-      "time": "12:30:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
-      "genre": "",
-      "date_pretty": "Sun Dec 13"
-    },
-    {
-      "name": "Goss Productions Music School Showcase",
-      "date": "2026-12-13",
-      "time": "13:00:00",
+      "name": "Robert Glasper: Early Show (21+ Event)",
+      "date": "2026-12-15",
+      "time": "18:00:00",
       "venue": "Nectar Lounge",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Sun Dec 13"
-    },
-    {
-      "name": "Seattle Seahawks vs. New York Giants",
-      "date": "2026-12-13",
-      "time": "13:25:00",
-      "venue": "Lumen Field",
-      "segment": "Sports",
-      "genre": "Football",
-      "date_pretty": "Sun Dec 13"
+      "segment": "Music",
+      "genre": "Other",
+      "date_pretty": "Tue Dec 15"
     }
   ]
 }

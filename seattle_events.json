@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "Dead Poet Society w/ Honey Revenge",
-    "date": "2026-12-16",
-    "time": "18:30:00",
-    "venue": "The Showbox",
-    "segment": "Music",
-    "genre": "Other",
-    "date_pretty": "Wed Dec 16"
+    "name": "The Wizard of Oz - Musical",
+    "date": "2026-12-17",
+    "time": "13:30:00",
+    "venue": "5th Avenue Theatre",
+    "segment": "Undefined",
+    "genre": "",
+    "date_pretty": "Thu Dec 17"
   },
   "others": [
     {
-      "name": "Swervedriver (21 and Over)",
-      "date": "2026-12-16",
-      "time": "19:00:00",
-      "venue": "Neumos",
-      "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Wed Dec 16"
+      "name": "Washington Huskies Womens Basketball vs. Santa Cla",
+      "date": "2026-12-17",
+      "time": "",
+      "venue": "Alaska Airlines Arena at Hec Edmund",
+      "segment": "Sports",
+      "genre": "Basketball",
+      "date_pretty": "Thu Dec 17"
     },
     {
-      "name": "Westside Boogie - Ages 21+",
-      "date": "2026-12-16",
+      "name": "Alistair Ogden, Jenna Nobs",
+      "date": "2026-12-17",
+      "time": "18:30:00",
+      "venue": "The Rabbit Box",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Thu Dec 17"
+    },
+    {
+      "name": "Mohanad Elshieky: Green Books",
+      "date": "2026-12-17",
+      "time": "19:00:00",
+      "venue": "The Crocodile",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Thu Dec 17"
+    },
+    {
+      "name": "Cascadia Winter Solstice Thursday - Ages 21+",
+      "date": "2026-12-17",
       "time": "19:00:00",
       "venue": "Nectar Lounge",
       "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Wed Dec 16"
+      "genre": "Dance/Electronic",
+      "date_pretty": "Thu Dec 17"
     },
     {
-      "name": "Puget Sound Revels: The Midwinter Revels",
-      "date": "2026-12-16",
-      "time": "19:00:00",
-      "venue": "Rialto Theater",
-      "segment": "Arts & Theatre",
-      "genre": "Miscellaneous Theatre",
-      "date_pretty": "Wed Dec 16"
-    },
-    {
-      "name": "Trash Talk with Chris Crayzie",
-      "date": "2026-12-16",
+      "name": "Mona Love",
+      "date": "2026-12-17",
       "time": "19:00:00",
       "venue": "Nate Jackson's Super Funny Comedy C",
       "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Wed Dec 16"
-    },
-    {
-      "name": "Everett Silvertips vs. Calgary Hitmen",
-      "date": "2026-12-16",
-      "time": "19:05:00",
-      "venue": "Angel Of The Winds Arena",
-      "segment": "Sports",
-      "genre": "Hockey",
-      "date_pretty": "Wed Dec 16"
+      "date_pretty": "Thu Dec 17"
     },
     {
       "name": "The Wizard of Oz - Musical",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "19:30:00",
       "venue": "5th Avenue Theatre",
       "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Wed Dec 16"
+      "date_pretty": "Thu Dec 17"
     },
     {
-      "name": "George Balanchine's The Nutcracker",
-      "date": "2026-12-16",
+      "name": "Bupp! Gameshow Night!",
+      "date": "2026-12-17",
       "time": "19:30:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
+      "venue": "Chop Suey",
+      "segment": "Miscellaneous",
       "genre": "",
-      "date_pretty": "Wed Dec 16"
+      "date_pretty": "Thu Dec 17"
     }
   ]
 }

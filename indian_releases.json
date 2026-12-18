@@ -1,26 +1,26 @@
 {
   "hero": {
-    "title": "King",
-    "original_title": "किंग",
+    "title": "Chor Nikal Ke Bhaga 2",
+    "original_title": "चोर निकल के भागा २",
     "language": "Hindi",
-    "rating": 0.0,
-    "release_date": "2026-12-24",
-    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+    "rating": 2.3,
+    "release_date": "2026-12-16",
+    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
     "genres": [
       "Action",
-      "Thriller"
+      "Drama"
     ]
   },
   "others": [
     {
-      "title": "Idupu Kayitham",
-      "language": "Telugu",
-      "release_date": "2026-12-10"
+      "title": "King",
+      "language": "Hindi",
+      "release_date": "2026-12-24"
     },
     {
-      "title": "Asareeri",
-      "language": "Tamil",
-      "release_date": "2027-01-01"
+      "title": "Golmaal 5",
+      "language": "Hindi",
+      "release_date": "2027-01-08"
     },
     {
       "title": "Athimanoharam",
@@ -28,9 +28,9 @@
       "release_date": "2026-12-24"
     },
     {
-      "title": "Chor Nikal Ke Bhaga 2",
-      "language": "Hindi",
-      "release_date": "2026-12-17"
+      "title": "Dada",
+      "language": "Telugu",
+      "release_date": "2026-12-24"
     }
   ]
 }

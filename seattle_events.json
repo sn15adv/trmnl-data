@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "The Wizard of Oz - Musical",
-    "date": "2026-12-17",
-    "time": "13:30:00",
-    "venue": "5th Avenue Theatre",
-    "segment": "Undefined",
-    "genre": "",
-    "date_pretty": "Thu Dec 17"
+    "name": "Women's Basketball vs Portland State",
+    "date": "2026-12-18",
+    "time": "18:00:00",
+    "venue": "Seattle University Redhawk Center",
+    "segment": "Sports",
+    "genre": "Basketball",
+    "date_pretty": "Fri Dec 18"
   },
   "others": [
     {
-      "name": "Washington Huskies Womens Basketball vs. Santa Cla",
-      "date": "2026-12-17",
-      "time": "",
-      "venue": "Alaska Airlines Arena at Hec Edmund",
-      "segment": "Sports",
-      "genre": "Basketball",
-      "date_pretty": "Thu Dec 17"
-    },
-    {
-      "name": "Alistair Ogden, Jenna Nobs",
-      "date": "2026-12-17",
+      "name": "Rain City Doom Fest - Ages 21+",
+      "date": "2026-12-18",
       "time": "18:30:00",
-      "venue": "The Rabbit Box",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Thu Dec 17"
-    },
-    {
-      "name": "Mohanad Elshieky: Green Books",
-      "date": "2026-12-17",
-      "time": "19:00:00",
-      "venue": "The Crocodile",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Thu Dec 17"
-    },
-    {
-      "name": "Cascadia Winter Solstice Thursday - Ages 21+",
-      "date": "2026-12-17",
-      "time": "19:00:00",
-      "venue": "Nectar Lounge",
+      "venue": "El Corazon",
       "segment": "Music",
-      "genre": "Dance/Electronic",
-      "date_pretty": "Thu Dec 17"
+      "genre": "Other",
+      "date_pretty": "Fri Dec 18"
     },
     {
-      "name": "Mona Love",
-      "date": "2026-12-17",
+      "name": "Junhee",
+      "date": "2026-12-18",
+      "time": "19:00:00",
+      "venue": "The Showbox",
+      "segment": "Music",
+      "genre": "Pop",
+      "date_pretty": "Fri Dec 18"
+    },
+    {
+      "name": "Dusty Slay: The Neighborhood Guy",
+      "date": "2026-12-18",
+      "time": "19:00:00",
+      "venue": "Moore Theatre",
+      "segment": "Arts & Theatre",
+      "genre": "Comedy",
+      "date_pretty": "Fri Dec 18"
+    },
+    {
+      "name": "The Polar Express",
+      "date": "2026-12-18",
+      "time": "19:00:00",
+      "venue": "Admiral Theatre - WA",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Fri Dec 18"
+    },
+    {
+      "name": "The Jinkx & DeLa Holiday Show",
+      "date": "2026-12-18",
+      "time": "19:00:00",
+      "venue": "Pantages Theater",
+      "segment": "Arts & Theatre",
+      "genre": "Performance Art",
+      "date_pretty": "Fri Dec 18"
+    },
+    {
+      "name": "Funny Marco",
+      "date": "2026-12-18",
       "time": "19:00:00",
       "venue": "Nate Jackson's Super Funny Comedy C",
       "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Thu Dec 17"
+      "date_pretty": "Fri Dec 18"
     },
     {
-      "name": "The Wizard of Oz - Musical",
-      "date": "2026-12-17",
-      "time": "19:30:00",
-      "venue": "5th Avenue Theatre",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Thu Dec 17"
-    },
-    {
-      "name": "Bupp! Gameshow Night!",
-      "date": "2026-12-17",
-      "time": "19:30:00",
-      "venue": "Chop Suey",
-      "segment": "Miscellaneous",
-      "genre": "",
-      "date_pretty": "Thu Dec 17"
+      "name": "Seattle Thunderbirds vs. Calgary Hitmen",
+      "date": "2026-12-18",
+      "time": "19:05:00",
+      "venue": "accesso ShoWare Center",
+      "segment": "Sports",
+      "genre": "Miscellaneous",
+      "date_pretty": "Fri Dec 18"
     }
   ]
 }

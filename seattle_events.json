@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "Women's Basketball vs Portland State",
-    "date": "2026-12-18",
-    "time": "18:00:00",
-    "venue": "Seattle University Redhawk Center",
-    "segment": "Sports",
-    "genre": "Basketball",
-    "date_pretty": "Fri Dec 18"
+    "name": "The Wizard of Oz - Musical",
+    "date": "2026-12-19",
+    "time": "13:30:00",
+    "venue": "5th Avenue Theatre",
+    "segment": "Undefined",
+    "genre": "",
+    "date_pretty": "Sat Dec 19"
   },
   "others": [
     {
-      "name": "Rain City Doom Fest - Ages 21+",
-      "date": "2026-12-18",
-      "time": "18:30:00",
-      "venue": "El Corazon",
-      "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Fri Dec 18"
-    },
-    {
-      "name": "Junhee",
-      "date": "2026-12-18",
-      "time": "19:00:00",
-      "venue": "The Showbox",
-      "segment": "Music",
-      "genre": "Pop",
-      "date_pretty": "Fri Dec 18"
-    },
-    {
-      "name": "Dusty Slay: The Neighborhood Guy",
-      "date": "2026-12-18",
-      "time": "19:00:00",
-      "venue": "Moore Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Comedy",
-      "date_pretty": "Fri Dec 18"
-    },
-    {
-      "name": "The Polar Express",
-      "date": "2026-12-18",
-      "time": "19:00:00",
-      "venue": "Admiral Theatre - WA",
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-12-19",
+      "time": "14:00:00",
+      "venue": "McCaw Hall",
       "segment": "Arts & Theatre",
       "genre": "",
-      "date_pretty": "Fri Dec 18"
+      "date_pretty": "Sat Dec 19"
     },
     {
-      "name": "The Jinkx & DeLa Holiday Show",
-      "date": "2026-12-18",
-      "time": "19:00:00",
+      "name": "Tacoma City Ballet: Nutcracker",
+      "date": "2026-12-19",
+      "time": "14:00:00",
       "venue": "Pantages Theater",
       "segment": "Arts & Theatre",
+      "genre": "Dance",
+      "date_pretty": "Sat Dec 19"
+    },
+    {
+      "name": "Tacoma City Ballet: Nutcracker - Tacoma Premium Ex",
+      "date": "2026-12-19",
+      "time": "14:00:00",
+      "venue": "Pantages Theater",
+      "segment": "Miscellaneous",
+      "genre": "Undefined",
+      "date_pretty": "Sat Dec 19"
+    },
+    {
+      "name": "Jingle All The Gay!",
+      "date": "2026-12-19",
+      "time": "16:00:00",
+      "venue": "Neptune Theatre",
+      "segment": "Arts & Theatre",
       "genre": "Performance Art",
-      "date_pretty": "Fri Dec 18"
+      "date_pretty": "Sat Dec 19"
     },
     {
-      "name": "Funny Marco",
-      "date": "2026-12-18",
-      "time": "19:00:00",
-      "venue": "Nate Jackson's Super Funny Comedy C",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Fri Dec 18"
+      "name": "Trans Music Showcase",
+      "date": "2026-12-19",
+      "time": "16:30:00",
+      "venue": "Chop Suey",
+      "segment": "Music",
+      "genre": "Alternative",
+      "date_pretty": "Sat Dec 19"
     },
     {
-      "name": "Seattle Thunderbirds vs. Calgary Hitmen",
-      "date": "2026-12-18",
-      "time": "19:05:00",
-      "venue": "accesso ShoWare Center",
+      "name": "Seattle Holiday Classic: SU v WSU and UW v Baylor",
+      "date": "2026-12-19",
+      "time": "16:30:00",
+      "venue": "Climate Pledge Arena",
       "segment": "Sports",
-      "genre": "Miscellaneous",
-      "date_pretty": "Fri Dec 18"
+      "genre": "Basketball",
+      "date_pretty": "Sat Dec 19"
+    },
+    {
+      "name": "Coga- Combat Games",
+      "date": "2026-12-19",
+      "time": "18:00:00",
+      "venue": "Suquamish Clearwater Casino Event C",
+      "segment": "Sports",
+      "genre": "Martial Arts",
+      "date_pretty": "Sat Dec 19"
     }
   ]
 }

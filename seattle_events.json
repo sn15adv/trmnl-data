@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "The Wizard of Oz - Musical",
-    "date": "2026-12-19",
-    "time": "13:30:00",
-    "venue": "5th Avenue Theatre",
-    "segment": "Undefined",
+    "name": "George Balanchine's The Nutcracker",
+    "date": "2026-12-20",
+    "time": "12:30:00",
+    "venue": "McCaw Hall",
+    "segment": "Arts & Theatre",
     "genre": "",
-    "date_pretty": "Sat Dec 19"
+    "date_pretty": "Sun Dec 20"
   },
   "others": [
     {
-      "name": "George Balanchine's The Nutcracker",
-      "date": "2026-12-19",
-      "time": "14:00:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
+      "name": "The Wizard of Oz - Musical",
+      "date": "2026-12-20",
+      "time": "13:30:00",
+      "venue": "5th Avenue Theatre",
+      "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Sat Dec 19"
+      "date_pretty": "Sun Dec 20"
+    },
+    {
+      "name": "Dina Martina",
+      "date": "2026-12-20",
+      "time": "14:00:00",
+      "venue": "Union Arts Center",
+      "segment": "Arts & Theatre",
+      "genre": "Miscellaneous",
+      "date_pretty": "Sun Dec 20"
+    },
+    {
+      "name": "Washington Huskies Womens Basketball vs. Portland ",
+      "date": "2026-12-20",
+      "time": "14:00:00",
+      "venue": "Alaska Airlines Arena at Hec Edmund",
+      "segment": "Sports",
+      "genre": "Basketball",
+      "date_pretty": "Sun Dec 20"
     },
     {
       "name": "Tacoma City Ballet: Nutcracker",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "time": "14:00:00",
       "venue": "Pantages Theater",
       "segment": "Arts & Theatre",
       "genre": "Dance",
-      "date_pretty": "Sat Dec 19"
+      "date_pretty": "Sun Dec 20"
     },
     {
       "name": "Tacoma City Ballet: Nutcracker - Tacoma Premium Ex",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "time": "14:00:00",
       "venue": "Pantages Theater",
       "segment": "Miscellaneous",
       "genre": "Undefined",
-      "date_pretty": "Sat Dec 19"
+      "date_pretty": "Sun Dec 20"
     },
     {
-      "name": "Jingle All The Gay!",
-      "date": "2026-12-19",
+      "name": "*SOLD OUT* Clock-Out Lounge Presents: Blue Xmas wi",
+      "date": "2026-12-20",
+      "time": "15:00:00",
+      "venue": "Clock-Out Lounge",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Sun Dec 20"
+    },
+    {
+      "name": "Seattle Torrent vs. Vegas Vanguards",
+      "date": "2026-12-20",
       "time": "16:00:00",
-      "venue": "Neptune Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Performance Art",
-      "date_pretty": "Sat Dec 19"
-    },
-    {
-      "name": "Trans Music Showcase",
-      "date": "2026-12-19",
-      "time": "16:30:00",
-      "venue": "Chop Suey",
-      "segment": "Music",
-      "genre": "Alternative",
-      "date_pretty": "Sat Dec 19"
-    },
-    {
-      "name": "Seattle Holiday Classic: SU v WSU and UW v Baylor",
-      "date": "2026-12-19",
-      "time": "16:30:00",
       "venue": "Climate Pledge Arena",
       "segment": "Sports",
-      "genre": "Basketball",
-      "date_pretty": "Sat Dec 19"
-    },
-    {
-      "name": "Coga- Combat Games",
-      "date": "2026-12-19",
-      "time": "18:00:00",
-      "venue": "Suquamish Clearwater Casino Event C",
-      "segment": "Sports",
-      "genre": "Martial Arts",
-      "date_pretty": "Sat Dec 19"
+      "genre": "Hockey",
+      "date_pretty": "Sun Dec 20"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Avengers: Doomsday",
-    "rating": 6.7,
+    "rating": 6.6,
     "runtime": "2h 32m",
     "release_date": "2026-12-18",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
@@ -25,8 +25,8 @@
       "rating": 7.9
     },
     {
-      "title": "The Hunger Games: Sunrise on the Re",
-      "rating": 7.6
+      "title": "Dune: Part Two",
+      "rating": 8.1
     }
   ]
 }

@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "George Balanchine's The Nutcracker",
-    "date": "2026-12-22",
-    "time": "14:00:00",
-    "venue": "McCaw Hall",
-    "segment": "Arts & Theatre",
+    "name": "The Wizard of Oz - Musical",
+    "date": "2026-12-23",
+    "time": "13:00:00",
+    "venue": "5th Avenue Theatre",
+    "segment": "Undefined",
     "genre": "",
-    "date_pretty": "Tue Dec 22"
+    "date_pretty": "Wed Dec 23"
   },
   "others": [
     {
-      "name": "Seattle Kraken vs. San Jose Sharks",
-      "date": "2026-12-22",
-      "time": "18:40:00",
-      "venue": "Climate Pledge Arena",
-      "segment": "Sports",
-      "genre": "Hockey",
-      "date_pretty": "Tue Dec 22"
+      "name": "Disney's Beauty and the Beast (Touring)",
+      "date": "2026-12-23",
+      "time": "13:00:00",
+      "venue": "Paramount Theatre",
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "date_pretty": "Wed Dec 23"
+    },
+    {
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-12-23",
+      "time": "14:00:00",
+      "venue": "McCaw Hall",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Wed Dec 23"
+    },
+    {
+      "name": "The Wizard of Oz - Musical",
+      "date": "2026-12-23",
+      "time": "18:30:00",
+      "venue": "5th Avenue Theatre",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Wed Dec 23"
     },
     {
       "name": "The Jinkx & DeLa Holiday Show",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "time": "19:00:00",
       "venue": "Moore Theatre",
       "segment": "Arts & Theatre",
       "genre": "Performance Art",
-      "date_pretty": "Tue Dec 22"
+      "date_pretty": "Wed Dec 23"
     },
     {
-      "name": "Men's Basketball vs UC Davis",
-      "date": "2026-12-22",
+      "name": "Seattle Torrent vs. Boston Fleet",
+      "date": "2026-12-23",
       "time": "19:00:00",
-      "venue": "Seattle University Redhawk Center",
+      "venue": "Climate Pledge Arena",
       "segment": "Sports",
-      "genre": "Basketball",
-      "date_pretty": "Tue Dec 22"
-    },
-    {
-      "name": "Home For The Holidays VI",
-      "date": "2026-12-22",
-      "time": "19:00:00",
-      "venue": "Chop Suey",
-      "segment": "Music",
-      "genre": "Other",
-      "date_pretty": "Tue Dec 22"
-    },
-    {
-      "name": "Tuesdays With Kev- Gremlins (free movie night)",
-      "date": "2026-12-22",
-      "time": "19:00:00",
-      "venue": "Clock-Out Lounge",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Tue Dec 22"
-    },
-    {
-      "name": "Tight Five Tuesdays Open Mic!",
-      "date": "2026-12-22",
-      "time": "19:00:00",
-      "venue": "Nate Jackson's Super Funny Comedy C",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Tue Dec 22"
+      "genre": "Hockey",
+      "date_pretty": "Wed Dec 23"
     },
     {
       "name": "Disney's Beauty and the Beast (Touring)",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "time": "19:30:00",
       "venue": "Paramount Theatre",
       "segment": "Arts & Theatre",
       "genre": "Theatre",
-      "date_pretty": "Tue Dec 22"
+      "date_pretty": "Wed Dec 23"
+    },
+    {
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-12-23",
+      "time": "19:30:00",
+      "venue": "McCaw Hall",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Wed Dec 23"
     }
   ]
 }

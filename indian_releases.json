@@ -1,22 +1,17 @@
 {
   "hero": {
-    "title": "Chor Nikal Ke Bhaga 2",
-    "original_title": "चोर निकल के भागा २",
+    "title": "King",
+    "original_title": "किंग",
     "language": "Hindi",
-    "rating": 4.4,
-    "release_date": "2026-12-16",
-    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+    "rating": 8.2,
+    "release_date": "2026-12-23",
+    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "genres": [
       "Action",
-      "Drama"
+      "Thriller"
     ]
   },
   "others": [
-    {
-      "title": "King",
-      "language": "Hindi",
-      "release_date": "2026-12-23"
-    },
     {
       "title": "Golmaal 5",
       "language": "Hindi",
@@ -31,6 +26,11 @@
       "title": "Love Bite",
       "language": "Tamil",
       "release_date": "2026-12-18"
+    },
+    {
+      "title": "Moon Walk",
+      "language": "Tamil",
+      "release_date": "2026-12-24"
     }
   ]
 }

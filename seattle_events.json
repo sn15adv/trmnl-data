@@ -10,60 +10,6 @@
   },
   "others": [
     {
-      "name": "George Balanchine's The Nutcracker",
-      "date": "2026-12-24",
-      "time": "12:30:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
-      "genre": "",
-      "date_pretty": "Thu Dec 24"
-    },
-    {
-      "name": "The Wizard of Oz - Musical",
-      "date": "2026-12-24",
-      "time": "13:00:00",
-      "venue": "5th Avenue Theatre",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Thu Dec 24"
-    },
-    {
-      "name": "Disney's Beauty and the Beast (Touring)",
-      "date": "2026-12-24",
-      "time": "13:00:00",
-      "venue": "Paramount Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Theatre",
-      "date_pretty": "Thu Dec 24"
-    },
-    {
-      "name": "Dina Martina",
-      "date": "2026-12-24",
-      "time": "14:00:00",
-      "venue": "Union Arts Center",
-      "segment": "Arts & Theatre",
-      "genre": "Miscellaneous",
-      "date_pretty": "Thu Dec 24"
-    },
-    {
-      "name": "The Jinkx & DeLa Holiday Show",
-      "date": "2026-12-24",
-      "time": "17:00:00",
-      "venue": "Moore Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Performance Art",
-      "date_pretty": "Thu Dec 24"
-    },
-    {
-      "name": "Lumen Field Stadium Tours",
-      "date": "2026-12-24",
-      "time": "",
-      "venue": "Lumen Field Stadium Tours",
-      "segment": "Miscellaneous",
-      "genre": "Undefined",
-      "date_pretty": "Thu Dec 24"
-    },
-    {
       "name": "Seattle Seahawks vs. Los Angeles Rams",
       "date": "2026-12-25",
       "time": "17:15:00",
@@ -71,6 +17,60 @@
       "segment": "Sports",
       "genre": "Football",
       "date_pretty": "Fri Dec 25"
+    },
+    {
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-12-26",
+      "time": "12:30:00",
+      "venue": "McCaw Hall",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Sat Dec 26"
+    },
+    {
+      "name": "The Wizard of Oz - Musical",
+      "date": "2026-12-26",
+      "time": "13:00:00",
+      "venue": "5th Avenue Theatre",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Sat Dec 26"
+    },
+    {
+      "name": "Disney's Beauty and the Beast (Touring)",
+      "date": "2026-12-26",
+      "time": "14:00:00",
+      "venue": "Paramount Theatre",
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "date_pretty": "Sat Dec 26"
+    },
+    {
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-12-26",
+      "time": "17:30:00",
+      "venue": "McCaw Hall",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Sat Dec 26"
+    },
+    {
+      "name": "Lucy Darling Of The Holidays",
+      "date": "2026-12-26",
+      "time": "17:30:00",
+      "venue": "Neptune Theatre",
+      "segment": "Arts & Theatre",
+      "genre": "Comedy",
+      "date_pretty": "Sat Dec 26"
+    },
+    {
+      "name": "3:30pm Preshow Talkback Upgrade",
+      "date": "2026-12-26",
+      "time": "17:30:00",
+      "venue": "Neptune Theatre",
+      "segment": "Miscellaneous",
+      "genre": "Undefined",
+      "date_pretty": "Sat Dec 26"
     }
   ]
 }

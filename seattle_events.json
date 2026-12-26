@@ -1,32 +1,14 @@
 {
   "hero": {
-    "name": "We will be closed 12/24 and 12/25",
-    "date": "2026-12-24",
-    "time": "00:00:00",
-    "venue": "Clock-Out Lounge",
-    "segment": "Miscellaneous",
+    "name": "George Balanchine's The Nutcracker",
+    "date": "2026-12-26",
+    "time": "12:30:00",
+    "venue": "McCaw Hall",
+    "segment": "Arts & Theatre",
     "genre": "",
-    "date_pretty": "Thu Dec 24"
+    "date_pretty": "Sat Dec 26"
   },
   "others": [
-    {
-      "name": "Seattle Seahawks vs. Los Angeles Rams",
-      "date": "2026-12-25",
-      "time": "17:15:00",
-      "venue": "Lumen Field",
-      "segment": "Sports",
-      "genre": "Football",
-      "date_pretty": "Fri Dec 25"
-    },
-    {
-      "name": "George Balanchine's The Nutcracker",
-      "date": "2026-12-26",
-      "time": "12:30:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
-      "genre": "",
-      "date_pretty": "Sat Dec 26"
-    },
     {
       "name": "The Wizard of Oz - Musical",
       "date": "2026-12-26",
@@ -70,6 +52,24 @@
       "venue": "Neptune Theatre",
       "segment": "Miscellaneous",
       "genre": "Undefined",
+      "date_pretty": "Sat Dec 26"
+    },
+    {
+      "name": "The Wizard of Oz - Musical",
+      "date": "2026-12-26",
+      "time": "18:30:00",
+      "venue": "5th Avenue Theatre",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Sat Dec 26"
+    },
+    {
+      "name": "Disney's Beauty and the Beast (Touring)",
+      "date": "2026-12-26",
+      "time": "19:30:00",
+      "venue": "Paramount Theatre",
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
       "date_pretty": "Sat Dec 26"
     }
   ]

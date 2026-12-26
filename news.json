@@ -1,16 +1,25 @@
 {
   "articles": [
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends"
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC"
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
     },
     {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
     },
     {
       "title": "At least 14 elderly people killed in retirement home fire in Brazil"
@@ -20,15 +29,6 @@
     },
     {
       "title": "Love Is Blind South Africa fuels debate over paying bride prices"
-    },
-    {
-      "title": "Bruce Willis' wife calls for US dementia registry"
-    },
-    {
-      "title": "Al Jazeera network banned from operating in Pakistan"
-    },
-    {
-      "title": "US storm continues to disrupt holiday travel"
     }
   ]
 }

@@ -3,7 +3,7 @@
     "title": "King",
     "original_title": "किंग",
     "language": "Hindi",
-    "rating": 7.0,
+    "rating": 5.9,
     "release_date": "2026-12-23",
     "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "genres": [
@@ -13,13 +13,8 @@
   },
   "others": [
     {
-      "title": "Golmaal 5",
-      "language": "Hindi",
-      "release_date": "2027-01-08"
-    },
-    {
-      "title": "Athimanoharam",
-      "language": "Malayalam",
+      "title": "Thagappan",
+      "language": "Tamil",
       "release_date": "2026-12-24"
     },
     {
@@ -28,8 +23,13 @@
       "release_date": "2026-12-24"
     },
     {
-      "title": "Thagappan",
+      "title": "Irandu Vaanam",
       "language": "Tamil",
+      "release_date": "2026-12-25"
+    },
+    {
+      "title": "Athimanoharam",
+      "language": "Malayalam",
       "release_date": "2026-12-24"
     }
   ]

@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "George Balanchine's The Nutcracker",
-    "date": "2026-12-26",
-    "time": "12:30:00",
-    "venue": "McCaw Hall",
-    "segment": "Arts & Theatre",
+    "name": "That's So Throwback Drag Brunch",
+    "date": "2026-12-27",
+    "time": "12:00:00",
+    "venue": "Nate Jackson's Super Funny Comedy C",
+    "segment": "Undefined",
     "genre": "",
-    "date_pretty": "Sat Dec 26"
+    "date_pretty": "Sun Dec 27"
   },
   "others": [
     {
+      "name": "George Balanchine's The Nutcracker",
+      "date": "2026-12-27",
+      "time": "12:30:00",
+      "venue": "McCaw Hall",
+      "segment": "Arts & Theatre",
+      "genre": "",
+      "date_pretty": "Sun Dec 27"
+    },
+    {
       "name": "The Wizard of Oz - Musical",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "time": "13:00:00",
       "venue": "5th Avenue Theatre",
       "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Sat Dec 26"
+      "date_pretty": "Sun Dec 27"
     },
     {
       "name": "Disney's Beauty and the Beast (Touring)",
-      "date": "2026-12-26",
-      "time": "14:00:00",
+      "date": "2026-12-27",
+      "time": "13:00:00",
       "venue": "Paramount Theatre",
       "segment": "Arts & Theatre",
       "genre": "Theatre",
-      "date_pretty": "Sat Dec 26"
+      "date_pretty": "Sun Dec 27"
     },
     {
-      "name": "George Balanchine's The Nutcracker",
-      "date": "2026-12-26",
-      "time": "17:30:00",
-      "venue": "McCaw Hall",
-      "segment": "Arts & Theatre",
-      "genre": "",
-      "date_pretty": "Sat Dec 26"
+      "name": "Seattle Torrent vs. Minnesota Frost",
+      "date": "2026-12-27",
+      "time": "16:00:00",
+      "venue": "Climate Pledge Arena",
+      "segment": "Sports",
+      "genre": "Hockey",
+      "date_pretty": "Sun Dec 27"
     },
     {
       "name": "Lucy Darling Of The Holidays",
-      "date": "2026-12-26",
-      "time": "17:30:00",
+      "date": "2026-12-27",
+      "time": "16:00:00",
       "venue": "Neptune Theatre",
       "segment": "Arts & Theatre",
       "genre": "Comedy",
-      "date_pretty": "Sat Dec 26"
+      "date_pretty": "Sun Dec 27"
     },
     {
-      "name": "3:30pm Preshow Talkback Upgrade",
-      "date": "2026-12-26",
-      "time": "17:30:00",
+      "name": "2pm Preshow Talkback Upgrade",
+      "date": "2026-12-27",
+      "time": "16:00:00",
       "venue": "Neptune Theatre",
       "segment": "Miscellaneous",
       "genre": "Undefined",
-      "date_pretty": "Sat Dec 26"
+      "date_pretty": "Sun Dec 27"
     },
     {
-      "name": "The Wizard of Oz - Musical",
-      "date": "2026-12-26",
-      "time": "18:30:00",
-      "venue": "5th Avenue Theatre",
-      "segment": "Undefined",
-      "genre": "",
-      "date_pretty": "Sat Dec 26"
-    },
-    {
-      "name": "Disney's Beauty and the Beast (Touring)",
-      "date": "2026-12-26",
-      "time": "19:30:00",
-      "venue": "Paramount Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Theatre",
-      "date_pretty": "Sat Dec 26"
+      "name": "Seattle Thunderbirds vs. Spokane Chiefs",
+      "date": "2026-12-27",
+      "time": "16:05:00",
+      "venue": "accesso ShoWare Center",
+      "segment": "Sports",
+      "genre": "Miscellaneous",
+      "date_pretty": "Sun Dec 27"
     }
   ]
 }

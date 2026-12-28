@@ -1,6 +1,9 @@
 {
   "articles": [
     {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports"
     },
     {
@@ -19,16 +22,13 @@
       "title": "Funeral held for Hezbollah commander killed in Israeli strike"
     },
     {
+      "title": "Japan executes man who stabbed 19 people in a care home"
+    },
+    {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says"
     },
     {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides"
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years"
     }
   ]
 }

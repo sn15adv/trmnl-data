@@ -1,16 +1,22 @@
 {
   "articles": [
     {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba"
+    },
+    {
       "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh"
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports"
+      "title": "Putin admits Russian cruise missile entered Finnish airspace"
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport"
     },
     {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
+    },
+    {
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly"
     },
     {
       "title": "Serbia's student-led movement declares victory in presidential election"
@@ -23,12 +29,6 @@
     },
     {
       "title": "Japan executes man who stabbed 19 people to death in a care home"
-    },
-    {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says"
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides"
     }
   ]
 }

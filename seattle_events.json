@@ -1,50 +1,14 @@
 {
   "hero": {
     "name": "Disney's Beauty and the Beast (Touring)",
-    "date": "2026-12-30",
-    "time": "19:30:00",
+    "date": "2026-12-31",
+    "time": "13:00:00",
     "venue": "Paramount Theatre",
     "segment": "Arts & Theatre",
     "genre": "Theatre",
-    "date_pretty": "Wed Dec 30"
+    "date_pretty": "Thu Dec 31"
   },
   "others": [
-    {
-      "name": "Kenny G",
-      "date": "2026-12-30",
-      "time": "19:30:00",
-      "venue": "Jazz Alley",
-      "segment": "Music",
-      "genre": "Pop",
-      "date_pretty": "Wed Dec 30"
-    },
-    {
-      "name": "Lucy Darling Of The Holidays",
-      "date": "2026-12-30",
-      "time": "20:00:00",
-      "venue": "Neptune Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Comedy",
-      "date_pretty": "Wed Dec 30"
-    },
-    {
-      "name": "Kenny G",
-      "date": "2026-12-30",
-      "time": "21:30:00",
-      "venue": "Jazz Alley",
-      "segment": "Music",
-      "genre": "Pop",
-      "date_pretty": "Wed Dec 30"
-    },
-    {
-      "name": "Disney's Beauty and the Beast (Touring)",
-      "date": "2026-12-31",
-      "time": "13:00:00",
-      "venue": "Paramount Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Theatre",
-      "date_pretty": "Thu Dec 31"
-    },
     {
       "name": "Seattle Torrent vs. New York Sirens",
       "date": "2026-12-31",
@@ -70,6 +34,42 @@
       "venue": "Neptune Theatre",
       "segment": "Arts & Theatre",
       "genre": "Comedy",
+      "date_pretty": "Thu Dec 31"
+    },
+    {
+      "name": "We are closing early tonight",
+      "date": "2026-12-31",
+      "time": "20:00:00",
+      "venue": "Clock-Out Lounge",
+      "segment": "Miscellaneous",
+      "genre": "",
+      "date_pretty": "Thu Dec 31"
+    },
+    {
+      "name": "Back to the 80s  - Ages 21+",
+      "date": "2026-12-31",
+      "time": "20:00:00",
+      "venue": "Nectar Lounge",
+      "segment": "Music",
+      "genre": "Other",
+      "date_pretty": "Thu Dec 31"
+    },
+    {
+      "name": "DJ Andy G",
+      "date": "2026-12-31",
+      "time": "20:30:00",
+      "venue": "Suquamish Clearwater Beach Rock Mus",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "date_pretty": "Thu Dec 31"
+    },
+    {
+      "name": "WAMU Theater Amplified: Slander (Not an Event Tick",
+      "date": "2026-12-31",
+      "time": "21:00:00",
+      "venue": "WAMU Theater",
+      "segment": "Miscellaneous",
+      "genre": "Undefined",
       "date_pretty": "Thu Dec 31"
     }
   ]

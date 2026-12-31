@@ -1,22 +1,18 @@
 {
   "hero": {
-    "title": "King",
-    "original_title": "किंग",
-    "language": "Hindi",
-    "rating": 5.7,
-    "release_date": "2026-12-23",
-    "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under ",
+    "title": "Irandu Vaanam",
+    "original_title": "இரண்டு வானம்",
+    "language": "Tamil",
+    "rating": 9.5,
+    "release_date": "2026-12-24",
+    "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing h",
     "genres": [
-      "Action",
-      "Thriller"
+      "Romance",
+      "Drama",
+      "Fantasy"
     ]
   },
   "others": [
-    {
-      "title": "Irandu Vaanam",
-      "language": "Tamil",
-      "release_date": "2026-12-25"
-    },
     {
       "title": "Thagappan",
       "language": "Tamil",
@@ -31,6 +27,11 @@
       "title": "Adhure Hum Adhure Tum",
       "language": "Hindi",
       "release_date": "2026-12-24"
+    },
+    {
+      "title": "Golmaal 5",
+      "language": "Hindi",
+      "release_date": "2027-01-08"
     }
   ]
 }

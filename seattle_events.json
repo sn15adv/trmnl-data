@@ -1,76 +1,76 @@
 {
   "hero": {
-    "name": "Disney's Beauty and the Beast (Touring)",
-    "date": "2026-12-31",
-    "time": "13:00:00",
-    "venue": "Paramount Theatre",
-    "segment": "Arts & Theatre",
-    "genre": "Theatre",
-    "date_pretty": "Thu Dec 31"
+    "name": "Everett Silvertips vs. Seattle Thunderbirds",
+    "date": "2027-01-01",
+    "time": "17:05:00",
+    "venue": "Angel Of The Winds Arena",
+    "segment": "Sports",
+    "genre": "Hockey",
+    "date_pretty": "Fri Jan 1"
   },
   "others": [
     {
-      "name": "Seattle Torrent vs. New York Sirens",
-      "date": "2026-12-31",
-      "time": "14:00:00",
-      "venue": "Climate Pledge Arena",
-      "segment": "Sports",
-      "genre": "Hockey",
-      "date_pretty": "Thu Dec 31"
-    },
-    {
-      "name": "Midnight at the Masquerade",
-      "date": "2026-12-31",
-      "time": "17:30:00",
-      "venue": "Kiana Lodge",
-      "segment": "Miscellaneous",
-      "genre": "Holiday",
-      "date_pretty": "Thu Dec 31"
-    },
-    {
-      "name": "Lucy Darling's New Year's Extravaganza",
-      "date": "2026-12-31",
-      "time": "19:30:00",
-      "venue": "Neptune Theatre",
-      "segment": "Arts & Theatre",
-      "genre": "Comedy",
-      "date_pretty": "Thu Dec 31"
-    },
-    {
-      "name": "We are closing early tonight",
-      "date": "2026-12-31",
-      "time": "20:00:00",
-      "venue": "Clock-Out Lounge",
-      "segment": "Miscellaneous",
+      "name": "BT Kingsley",
+      "date": "2027-01-01",
+      "time": "19:00:00",
+      "venue": "Nate Jackson's Super Funny Comedy C",
+      "segment": "Undefined",
       "genre": "",
-      "date_pretty": "Thu Dec 31"
+      "date_pretty": "Fri Jan 1"
     },
     {
-      "name": "Back to the 80s  - Ages 21+",
-      "date": "2026-12-31",
+      "name": "High On Fire",
+      "date": "2027-01-01",
       "time": "20:00:00",
-      "venue": "Nectar Lounge",
+      "venue": "The Showbox",
       "segment": "Music",
       "genre": "Other",
-      "date_pretty": "Thu Dec 31"
+      "date_pretty": "Fri Jan 1"
     },
     {
-      "name": "DJ Andy G",
-      "date": "2026-12-31",
+      "name": "Hair Nation - 80s Arena Rock Tribute",
+      "date": "2027-01-01",
       "time": "20:30:00",
       "venue": "Suquamish Clearwater Beach Rock Mus",
       "segment": "Music",
-      "genre": "Dance/Electronic",
-      "date_pretty": "Thu Dec 31"
+      "genre": "Rock",
+      "date_pretty": "Fri Jan 1"
     },
     {
-      "name": "WAMU Theater Amplified: Slander (Not an Event Tick",
-      "date": "2026-12-31",
+      "name": "WAMU Theater Amplified: Fisher (Not an Event Ticke",
+      "date": "2027-01-01",
       "time": "21:00:00",
       "venue": "WAMU Theater",
       "segment": "Miscellaneous",
       "genre": "Undefined",
-      "date_pretty": "Thu Dec 31"
+      "date_pretty": "Fri Jan 1"
+    },
+    {
+      "name": "Insomniac Presents: Fisher (18+)",
+      "date": "2027-01-01",
+      "time": "21:00:00",
+      "venue": "WAMU Theater",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "date_pretty": "Fri Jan 1"
+    },
+    {
+      "name": "Candi Pop!",
+      "date": "2027-01-01",
+      "time": "21:00:00",
+      "venue": "Chop Suey",
+      "segment": "Music",
+      "genre": "Pop",
+      "date_pretty": "Fri Jan 1"
+    },
+    {
+      "name": "BT Kingsley",
+      "date": "2027-01-01",
+      "time": "21:30:00",
+      "venue": "Nate Jackson's Super Funny Comedy C",
+      "segment": "Undefined",
+      "genre": "",
+      "date_pretty": "Fri Jan 1"
     }
   ]
 }

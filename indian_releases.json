@@ -1,36 +1,36 @@
 {
   "hero": {
-    "title": "Irandu Vaanam",
-    "original_title": "இரண்டு வானம்",
-    "language": "Tamil",
-    "rating": 9.5,
-    "release_date": "2026-12-24",
-    "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing h",
+    "title": "Golmaal 5",
+    "original_title": "गोलमाल ५",
+    "language": "Hindi",
+    "rating": 0.0,
+    "release_date": "2027-01-08",
+    "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
     "genres": [
-      "Romance",
-      "Drama",
-      "Fantasy"
+      "Action",
+      "Comedy",
+      "Horror"
     ]
   },
   "others": [
     {
-      "title": "Thagappan",
-      "language": "Tamil",
-      "release_date": "2026-12-24"
+      "title": "Reality",
+      "language": "Telugu",
+      "release_date": "2026-12-25"
     },
     {
-      "title": "Athimanoharam",
+      "title": "Kaaka",
+      "language": "Telugu",
+      "release_date": "2027-01-12"
+    },
+    {
+      "title": "Mysaa",
+      "language": "Telugu",
+      "release_date": "2027-01-01"
+    },
+    {
+      "title": "Happiloop",
       "language": "Malayalam",
-      "release_date": "2026-12-24"
-    },
-    {
-      "title": "Adhure Hum Adhure Tum",
-      "language": "Hindi",
-      "release_date": "2026-12-24"
-    },
-    {
-      "title": "Golmaal 5",
-      "language": "Hindi",
       "release_date": "2027-01-08"
     }
   ]
